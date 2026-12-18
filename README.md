@@ -544,39 +544,40 @@ Across these labs, I practiced:
 
 # Repository Structure
 
-A possible repository structure is:
+The Python labs are organized within the repository as follows:
 
 ```text
-python-fundamentals/
+Python/
+├── Lab1/
+│   └── Lab1.py
 │
-├── lab1/
-│   └── lesson1_exercises.py
+├── Lab2/
+│   └── Lab2.py
 │
-├── lab2/
-│   └── collections_exercises.py
+├── Lab3/
+│   └── Lab3.py
 │
-├── lab3/
-│   └── conditions_loops.py
+├── Lab4/
+│   └── Lab4.py
 │
-├── lab4/
-│   └── functions.py
+├── Lab5/
+│   ├── Lab5.py
+│   └── Lab5 Challenge.py
 │
-├── lab5/
-│   └── scope_args_kwargs.py
+├── Lab6/
+│   └── Lab6.py
 │
-├── lab6/
-│   └── pythonic_data_processing.py
+├── Lab7/
+│   └── Lab7.py
 │
-├── lab7/
-│   └── oop_fundamentals.py
+├── Lab8/
+│   └── Lab8.py
 │
-├── lab8/
-│   └── inheritance.py
+├── Lab9/
+│   └── Lab9.py
 │
-├── lab9/
-│   └── polymorphism_composition.py
-│
-└── README.md
+├── Python_Project/
+└── mohana_muruganandham.py
 ```
 
 ---
